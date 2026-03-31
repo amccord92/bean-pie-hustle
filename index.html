@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Bean Pie Hustle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Title Screen -->
+    <div id="title-screen">
+        <div class="title-content">
+            <h1>🥧 BEAN PIE HUSTLE 🥧</h1>
+            <p class="tagline">Dodge traffic. Avoid potholes. Sell pies. Stack bread.</p>
+            <div class="start-info">
+                <p>🚗 Dodge speeding cars</p>
+                <p>🕳️ Avoid potholes</p>
+                <p>🐦 Watch for birds</p>
+                <p>💰 Sell pies to customers</p>
+            </div>
+            <button id="start-btn" class="big-btn">START HUSTLIN'</button>
+            <p class="controls-hint">Arrow keys / WASD / Swipe to move</p>
+        </div>
+    </div>
+
+    <!-- Game Screen -->
+    <canvas id="game-canvas"></canvas>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+        <div class="hud-item" id="hud-money">💰 $0</div>
+        <div class="hud-item" id="hud-pies">🥧 ×8</div>
+        <div class="hud-item" id="hud-lives">❤️❤️❤️</div>
+        <div class="hud-item" id="hud-level">📍 Lv 1</div>
+    </div>
+
+    <!-- Mobile Controls -->
+    <div id="mobile-controls" class="hidden">
+        <button class="ctrl-btn" id="ctrl-up">▲</button>
+        <div class="ctrl-row">
+            <button class="ctrl-btn" id="ctrl-left">◀</button>
+            <button class="ctrl-btn" id="ctrl-down">▼</button>
+            <button class="ctrl-btn" id="ctrl-right">▶</button>
+        </div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="game-over" class="hidden">
+        <div class="overlay-content">
+            <h2>BUSTED!</h2>
+            <p id="final-score"></p>
+            <p id="final-pies"></p>
+            <button id="retry-btn" class="big-btn">TRY AGAIN</button>
+        </div>
+    </div>
+
+    <!-- Level Complete Screen -->
+    <div id="level-complete" class="hidden">
+        <div class="overlay-content">
+            <h2>PIE SOLD! 🥧💰</h2>
+            <p id="level-msg"></p>
+            <button id="next-level-btn" class="big-btn">KEEP HUSTLIN'</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
